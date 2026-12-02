@@ -11,9 +11,9 @@
         "bear/reactjs-module": "^0.3.3"
     },
     "require-dev": {
-        "composer/composer": "~1.0",
-        "phpunit/phpunit": "~4.8 || ~5.2",
-        "squizlabs/php_codesniffer": "~2.5",
+        "composer/composer": "~2.2",
+        "phpunit/phpunit": "^8.5.52",
+        "squizlabs/php_codesniffer": "~3.13",
         "phpmd/phpmd": "~2.3"
     },
     "minimum-stability": "dev",
